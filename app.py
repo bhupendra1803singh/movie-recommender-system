@@ -5,7 +5,7 @@ import streamlit as st
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-API_KEY = os.getenv("fb9dfba73144b9a510f65c864e19c45a")  # or temporarily: API_KEY = "your_new_key_here"
+API_KEY = os.getenv("fb9dfba73144b9a510f65c864e19c45a") 
 PLACEHOLDER = "https://placehold.co/500x750?text=No+Poster"
 
 session = requests.Session()
