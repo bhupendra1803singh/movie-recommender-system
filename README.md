@@ -31,7 +31,7 @@ movie-recommender-system/
 ├── tmdb_5000_movies.csv          # Source data: movie metadata
 ├── tmdb_5000_credits.csv         # Source data: cast and crew
 ├── requirements.txt              # App dependencies
-├── notebook.ipynb                #
+├── notebook.ipynb                # Data cleaning, tag engineering, stemming, vectorisation, and similarity matrix
 ├── .gitignore
 └── README.md
 ```
